@@ -9,7 +9,7 @@ export const livros = ref([
   },
   {
     id: 2,
-    titulo: "Harry Potter e a Pedra Filosofal",
+     titulo: "Harry Potter e a Pedra Filosofal",
     autor: "J.K. Rowling",
     descricao: "O início da jornada de um jovem bruxo."
   },

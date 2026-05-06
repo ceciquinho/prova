@@ -7,7 +7,6 @@
       <ion-input placeholder="E-mail"></ion-input>
       <ion-input type="password" placeholder="Senha"></ion-input>
 
-      <!-- 🔥 TESTE DIRETO -->
       <ion-button expand="block" router-link="/home">
         Entrar
       </ion-button>

@@ -15,7 +15,7 @@
       <div v-if="livro" class="box">
 
         <h2>{{ livro.titulo }}</h2>
-        <p class="autor">✍️ {{ livro.autor }}</p>
+        <p class="autor"> {{ livro.autor }}</p>
 
         <div class="linha"></div>
 

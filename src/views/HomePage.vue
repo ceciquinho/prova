@@ -8,7 +8,7 @@
     </ion-buttons>
     <ion-title>📚 Meus Livros</ion-title>
   </ion-toolbar>
-</ion-header>>
+</ion-header>
 
     <ion-content class="ion-padding">
 
@@ -33,11 +33,17 @@ import { computed } from 'vue'
 import { livros } from '../data/livros'
 
 import {
+  IonPage,
+  IonContent,
+  IonCard,
+  IonCardHeader,
+  IonCardTitle,
+  IonCardSubtitle,
   IonHeader,
   IonToolbar,
   IonTitle,
-  IonButtons,
-  IonBackButton
+  IonButtons,        
+  IonBackButton      
 } from '@ionic/vue'
 
 const lista = computed(() => livros.value)
